@@ -37,4 +37,4 @@ jobs:
         with:
           lrc_server: 'https://loadrunner-cloud.saas.microfocus.com'
           lrc_tenant: '329275281'
-          lrc_test_id: '1'
+          lrc_test_id: '1076'
